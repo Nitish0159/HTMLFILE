@@ -1,0 +1,83 @@
+#one{
+    border: 20px 20px 20px 20px;
+    height: 100px;
+    width: 100px;
+    margin-bottom: 50px;
+    margin-top: 25px;
+}
+#two{
+    height: 100px;
+    width: 100px;
+    border: 20px 20px 20px 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+#three{
+    height: 100px;
+    width: 100px;
+    border: solid 3px black;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+#four{
+        height: 100px;
+        width: 100px;
+        border: solid 3px black;
+        margin-bottom: 50px;
+        margin-top: 50px;
+}
+#ama{
+    background-color: #ff6969;
+    height: 60px;
+}
+.paragrap{
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+#content{
+    height: 700px;
+}
+a{
+    color: white;
+    margin-right: 200px;
+    font-size: larger;
+}
+button{
+    background-color: rgb(227, 114, 66);
+    transition-property: all;
+    color:aliceblue
+}
+#lol{
+    border-radius: 15%;
+}
+#olo{
+    font-size: x-large;
+    color: rgb(0, 0, 0);
+    font-style: italic;
+}
+footer{
+    background-color: #8d3030;
+    color: white;
+    text-align: center;
+    height: 60px;
+}
+#bal{
+    height: 40px;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-left: 5px;
+}
+.pokee{
+    border: 10px 10px 10px 10px;
+    display: inline;
+    float: left;
+    height: 100px;
+    width: 100px;
+}
+#nul{
+    font-family: Arial, Helvetica, sans-serif;
+}
+button:hover{
+    background-color: black;
+}
